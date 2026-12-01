@@ -2,35 +2,36 @@
 
 A collection of Neovim plugins for my personal use
 
-| Plugin          | Description                                                         | Credit                                 |
-| --------------- | ------------------------------------------------------------------- | -------------------------------------- |
-| copy lspconfig  | Quickly copy lspconfig configs into nvims config                    |                                        |
-| origami         | Use h and l to open close folds                                     | From chrisgrieser/nvim-origami         |
-| regions         | Mark regions and jump between them with nvim-scrollbar handler      | Based on VSCode                        |
-| pear            | Super simple file pair jumping                                      | From sylvianfranklin/pear              |
-| reminder        | Notify and highlight line numbers when saving unformatted content   |                                        |
-| nolint          | Quickly silent clang warnings                                       |                                        |
-| hipatterns      | Mini hipatterns handlers for various colors, css, and secrets       |                                        |
-| surround        | Simple selected text surround plugin                                |                                        |
-| scrollbar todo  | Show folke/todo-comments in nvim-scrollbar                          |                                        |
-| inlay           | Inject inlay hints into the buffer                                  | Based on Davidyz/inlayhint-filler.nvim |
-| templates       | Default content for new files by name and extension                 |                                        |
-| toggle          | Toggle common booleans with ctrl x & a                              |                                        |
-| ufo folds       | Specific fold handler for nvim ufo                                  |                                        |
-| badchars        | Highlight invisible characters                                      |                                        |
-| simple_todo     | Simple TODO list popup with autosave to a specified file            |                                        |
-| update actions  | Warn when github workflow actions are outdated                      |                                        |
-| blame           | Viewing Git blame of all lines in a buffer                          | Based on VSCode                        |
-| breadcrumbs     | Highlight line numbers with cursor activity                         |                                        |
-| scrollbar marks | Show marks in nvim-scrollbar                                        | By chrisgrieser                        |
-| oil git         | Show git status in oil buffer                                       | Rewrite of benomahony/oil-git.nvim     |
-| reviews         | Show GitHub PR reviews in buffer                                    |                                        |
-| fff             | Snacks Picker wrapper on fff.nvim                                   | Based on code from madmaxieee          |
-| auto commit     | Silly plugin that commits after every change                        |                                        |
-| typst preview   | Buggy live typst pdf viewer                                         |                                        |
-| tasks           | [moved to tasks.nvim](https://github.com/twhlynch/tasks.nvim)       |                                        |
-| notebook        | [moved to notebook.nvim](https://github.com/twhlynch/notebook.nvim) |                                        |
-| elk             | [moved to elk.nvim](https://github.com/twhlynch/elk.nvim)           |                                        |
+| Plugin              | Description                                                         | Credit                                     |
+| ------------------- | ------------------------------------------------------------------- | ------------------------------------------ |
+| copy lspconfig      | Quickly copy lspconfig configs into nvims config                    |                                            |
+| origami             | Use h and l to open close folds                                     | From chrisgrieser/nvim-origami             |
+| regions             | Mark regions and jump between them with nvim-scrollbar handler      | Based on VSCode                            |
+| pear                | Super simple file pair jumping                                      | From sylvianfranklin/pear                  |
+| reminder            | Notify and highlight line numbers when saving unformatted content   |                                            |
+| nolint              | Quickly silent clang warnings                                       |                                            |
+| hipatterns          | Mini hipatterns handlers for various colors, css, and secrets       |                                            |
+| surround            | Simple selected text surround plugin                                |                                            |
+| scrollbar todo      | Show folke/todo-comments in nvim-scrollbar                          |                                            |
+| inlay               | Inject inlay hints into the buffer                                  | Based on Davidyz/inlayhint-filler.nvim     |
+| templates           | Default content for new files by name and extension                 |                                            |
+| toggle              | Toggle common booleans with ctrl x & a                              |                                            |
+| ufo folds           | Specific fold handler for nvim ufo                                  |                                            |
+| badchars            | Highlight invisible characters                                      |                                            |
+| simple_todo         | Simple TODO list popup with autosave to a specified file            |                                            |
+| update actions      | Warn when github workflow actions are outdated                      |                                            |
+| nerdfont cheatsheet | Snacks picker for nerdfont icons                                    | Uses https://www.nerdfonts.com/cheat-sheet |
+| blame               | Viewing Git blame of all lines in a buffer                          | Based on VSCode                            |
+| breadcrumbs         | Highlight line numbers with cursor activity                         |                                            |
+| scrollbar marks     | Show marks in nvim-scrollbar                                        | By chrisgrieser                            |
+| oil git             | Show git status in oil buffer                                       | Rewrite of benomahony/oil-git.nvim         |
+| reviews             | Show GitHub PR reviews in buffer                                    |                                            |
+| fff                 | Snacks Picker wrapper on fff.nvim                                   | Based on code from madmaxieee              |
+| auto commit         | Silly plugin that commits after every change                        |                                            |
+| typst preview       | Buggy live typst pdf viewer                                         |                                            |
+| tasks               | [moved to tasks.nvim](https://github.com/twhlynch/tasks.nvim)       |                                            |
+| notebook            | [moved to notebook.nvim](https://github.com/twhlynch/notebook.nvim) |                                            |
+| elk                 | [moved to elk.nvim](https://github.com/twhlynch/elk.nvim)           |                                            |
 
 ## Default config
 
@@ -304,6 +305,17 @@ update_actions = {
 	enabled = true,
 	ttl_days = 7,
 	severity = vim.diagnostic.severity.WARN,
+},
+```
+
+</details>
+
+<details><summary>nerdfont_cheatsheet</summary>
+
+```lua
+nerdfont_cheatsheet = {
+	enabled = true,
+	key = "<C-.>",
 },
 ```
 
