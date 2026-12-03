@@ -21,6 +21,7 @@ A collection of Neovim plugins for my personal use
 | simple_todo         | Simple TODO list popup with autosave to a specified file            |                                            |
 | update actions      | Warn when github workflow actions are outdated                      |                                            |
 | nerdfont cheatsheet | Snacks picker for nerdfont icons                                    | Uses https://www.nerdfonts.com/cheat-sheet |
+| paste history       | Snacks picker for recent yanks and deletes                          |                                            |
 | blame               | Viewing Git blame of all lines in a buffer                          | Based on VSCode                            |
 | breadcrumbs         | Highlight line numbers with cursor activity                         |                                            |
 | scrollbar marks     | Show marks in nvim-scrollbar                                        | By chrisgrieser                            |
@@ -316,6 +317,18 @@ update_actions = {
 nerdfont_cheatsheet = {
 	enabled = true,
 	key = "<C-.>",
+},
+```
+
+</details>
+
+<details><summary>paste_history</summary>
+
+```lua
+paste_history = {
+	enabled = true,
+	key = "<leader><A-p>",
+	max = 100,
 },
 ```
 
