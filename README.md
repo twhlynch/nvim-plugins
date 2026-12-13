@@ -26,6 +26,7 @@ A collection of Neovim plugins for my personal use
 | breadcrumbs         | Highlight line numbers with cursor activity                         |                                            |
 | scrollbar marks     | Show marks in nvim-scrollbar                                        | By chrisgrieser                            |
 | oil git             | Show git status in oil buffer                                       | Rewrite of benomahony/oil-git.nvim         |
+| oil blame           | gitsigns current line blame for oil                                 | Uses lewis6991/gitsigns.nvim               |
 | reviews             | Show GitHub PR reviews in buffer                                    |                                            |
 | fff                 | Snacks Picker wrapper on fff.nvim                                   | Based on code from madmaxieee              |
 | auto commit         | Silly plugin that commits after every change                        |                                            |
@@ -418,6 +419,16 @@ oil_git = {
 		OilGitRenamed = { fg = "#cba6f7" },
 		OilGitUntracked = { fg = "#c48282" },
 	},
+},
+```
+
+</details>
+
+<details><summary>oil_blame</summary>
+
+```lua
+oil_blame = {
+	enabled = true,
 },
 ```
 
