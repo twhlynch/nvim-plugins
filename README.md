@@ -22,6 +22,7 @@ A collection of Neovim plugins for my personal use
 | update actions      | Warn when github workflow actions are outdated                      |                                            |
 | nerdfont cheatsheet | Snacks picker for nerdfont icons                                    | Uses https://www.nerdfonts.com/cheat-sheet |
 | paste history       | Snacks picker for recent yanks and deletes                          |                                            |
+| pi                  | Persistent togglable Pi terminal using Snacks                       | Based on snacks lazygit                    |
 | blame               | Viewing Git blame of all lines in a buffer                          | Based on VSCode                            |
 | breadcrumbs         | Highlight line numbers with cursor activity                         |                                            |
 | scrollbar marks     | Show marks in nvim-scrollbar                                        | By chrisgrieser                            |
@@ -330,6 +331,22 @@ paste_history = {
 	enabled = true,
 	key = "<leader><A-p>",
 	max = 100,
+},
+```
+
+</details>
+
+<details><summary>pi</summary>
+
+```lua
+pi = {
+	enabled = true,
+	key = "<leader>pi",
+	args = {},
+	cwd = nil,
+	win = {
+		position = "float",
+	},
 },
 ```
 
