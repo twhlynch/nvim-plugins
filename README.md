@@ -23,6 +23,7 @@ A collection of Neovim plugins for my personal use
 | nerdfont cheatsheet | Snacks picker for nerdfont icons                                    | Uses https://www.nerdfonts.com/cheat-sheet |
 | paste history       | Snacks picker for recent yanks and deletes                          |                                            |
 | pi                  | Persistent togglable Pi terminal using Snacks                       | Based on snacks lazygit                    |
+| llm hover           | Pi fallback for LSP hover                                           |                                            |
 | blame               | Viewing Git blame of all lines in a buffer                          | Based on VSCode                            |
 | breadcrumbs         | Highlight line numbers with cursor activity                         |                                            |
 | scrollbar marks     | Show marks in nvim-scrollbar                                        | By chrisgrieser                            |
@@ -347,6 +348,23 @@ pi = {
 	win = {
 		position = "float",
 	},
+},
+```
+
+</details>
+
+<details><summary>llm_hover</summary>
+
+```lua
+llm_hover = {
+	enabled = true,
+	cmd = "pi", -- requires Pi
+	model = nil, -- Pi default, or "provider/model"
+	timeout = 60000, -- milliseconds
+	context_lines = 60, -- lines either side of the cursor
+	max_context_chars = 16000, -- bytes
+	repo_file_chars = 2000, -- bytes per file
+	repo_files = { "README.md", "package.json", "Cargo.toml", "go.mod", "pyproject.toml", "CMakeLists.txt" },
 },
 ```
 
